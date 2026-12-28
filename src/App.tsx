@@ -32,7 +32,7 @@ const content = {
     trial: 'Agende sua aula experimental',
     seeClasses: 'Ver programas',
     explore: 'Conheça o trabalho',
-    credentials: ['Faixa preta 2º grau BJJ', 'Faixa preta 2º grau Luta Livre', 'Faixa marrom de Judô', 'Ex-atleta da Seleção Brasileira de Wrestling'],
+    credentials: ['Faixa preta 2º grau BJJ', 'Faixa preta 3º grau Luta Livre', 'Faixa marrom de Judô', 'Ex-atleta da Seleção Brasileira de Wrestling'],
     aboutEyebrow: 'Sobre mim',
     aboutTitle: 'Autoridade construída no tatame',
     about: [
@@ -116,7 +116,7 @@ const content = {
     trial: 'Book a trial class',
     seeClasses: 'View programs',
     explore: 'Discover the work',
-    credentials: ['2nd-degree BJJ black belt', '2nd-degree submission wrestling black belt', 'Judo brown belt', 'Former Brazilian Wrestling National Team athlete'],
+    credentials: ['2nd-degree BJJ black belt', '3rd-degree submission wrestling black belt', 'Judo brown belt', 'Former Brazilian Wrestling National Team athlete'],
     aboutEyebrow: 'About me',
     aboutTitle: 'Authority built on the mats',
     about: [
