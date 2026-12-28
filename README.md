@@ -61,6 +61,10 @@ Davidpage/
 │       ├── david-black-portrait.jpg
 │       ├── david-white-gracie.jpg
 │       ├── david-white-wrestling.jpg
+│       ├── gallery-kids-class.jpg
+│       ├── gallery-kids-mats.jpg
+│       ├── gallery-kids-training.jpg
+│       ├── gallery-team.jpg
 │       ├── logo-bjj.jpeg
 │       └── logo-wrestling.jpeg
 ├── src/

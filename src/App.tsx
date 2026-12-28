@@ -79,7 +79,7 @@ const content = {
     galleryEyebrow: 'Galeria',
     galleryTitle: 'No tatame e na academia',
     galleryIntro: 'Registros do treino, da competição e da rotina na Carlson Gracie Manaus.',
-    captions: ['Carlson Gracie Manaus', 'Treino de quimono', 'Equipe Carlson Gracie', 'No tatame de casa'],
+    captions: ['Equipe Carlson Gracie Manaus', 'Aula infantil', 'Treino com as crianças', 'Turma kids no tatame'],
     contactEyebrow: 'Contato',
     contactTitle: 'Agende sua aula experimental',
     contactIntro: 'Fale diretamente comigo pelo WhatsApp, acompanhe o dia a dia no Instagram ou envie sua mensagem pelo formulário.',
@@ -163,7 +163,7 @@ const content = {
     galleryEyebrow: 'Gallery',
     galleryTitle: 'On the mats and at the academy',
     galleryIntro: 'Moments from training, competition, and life at Carlson Gracie Manaus.',
-    captions: ['Carlson Gracie Manaus', 'Gi training', 'Carlson Gracie team', 'On home mats'],
+    captions: ['Carlson Gracie Manaus team', 'Kids class', 'Training with the kids', 'Kids team on the mats'],
     contactEyebrow: 'Contact',
     contactTitle: 'Book your trial class',
     contactIntro: 'Message me on WhatsApp, follow daily training on Instagram, or send a note using the form.',
@@ -198,10 +198,10 @@ const whatsappNumber = '5592993916066'
 const instagramUrl = 'https://www.instagram.com/prof.davidmoreira/'
 const sectionIds = ['home', 'about', 'methodology', 'classes', 'gallery', 'contact']
 const galleryImages = [
-  '/images/david-white-gracie.jpg',
-  '/images/david-black-portrait.jpg',
-  '/images/david-black-gracie.jpg',
-  '/images/david-white-wrestling.jpg',
+  '/images/gallery-team.jpg',
+  '/images/gallery-kids-class.jpg',
+  '/images/gallery-kids-training.jpg',
+  '/images/gallery-kids-mats.jpg',
 ]
 
 function App() {
